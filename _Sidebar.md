@@ -1,1 +1,1 @@
-I am hopeless. Please help me fix my life.
+I have no clue what I am doing.
