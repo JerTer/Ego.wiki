@@ -1,0 +1,1 @@
+This website is a music website where I post my compositions. If you want to play them I will link you to a YouTUBE video on sheet music. Please note that these are not copyrighted, and I give you permission to post it on any site you want just please credit me and link my site.
