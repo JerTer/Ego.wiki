@@ -1,0 +1,1 @@
+I will be starting a Nathan Hale musical. (not on broadway) I will just be preforming it some places. I will probably post the beginning in maybe a month.
